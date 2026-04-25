@@ -40,7 +40,6 @@ function FilterSidebar() {
 
   return (
     <div className="filter-sidebar">
-
       <div className="d-flex align-items-center gap-2 mb-4">
         <Filter size={20} className="text-primary" />
         <h4 className="m-0 fw-bold">Filters</h4>
@@ -48,21 +47,27 @@ function FilterSidebar() {
 
       {/* Category Selection */}
       <div className="filter-group mb-3">
-        <label className="filter-label"><Tag size={14} /> Category</label>
+        <label className="filter-label">
+          <Tag size={14} /> Category
+        </label>
         <select
           className="form-select filter-input"
           value={currentCategory || "all"} // ⭐ 4. Dropdown automatically matches URL
           onChange={handleCategoryChange} // ⭐ 5. Trigger new function
         >
           {categories.map((cat) => (
-            <option key={cat.value} value={cat.value}>{cat.label}</option>
+            <option key={cat.value} value={cat.value}>
+              {cat.label}
+            </option>
           ))}
         </select>
       </div>
 
       {/* Price Range */}
       <div className="filter-group mb-4">
-        <label className="filter-label"><DollarSign size={14} /> Price Range</label>
+        <label className="filter-label">
+          <DollarSign size={14} /> Price Range
+        </label>
         <div className="d-flex gap-2">
           <input
             type="number"
@@ -90,8 +95,10 @@ function FilterSidebar() {
 
         <div className="custom-marquee-container">
           <div className="custom-marquee-text">
-            Hurry up!!! Amazing deals available now 🔥 • 50% OFF on Electronics 💻 • New Fashion Arrivals 👗 • Free Shipping 🚀 • 
-            Hurry up!!! Amazing deals available now 🔥 • 50% OFF on Electronics 💻 • New Fashion Arrivals 👗 • Free Shipping 🚀
+            Hurry up!!! Amazing deals available now 🔥 • 50% OFF on Electronics
+            💻 • New Fashion Arrivals 👗 • Free Shipping 🚀 • Hurry up!!!
+            Amazing deals available now 🔥 • 50% OFF on Electronics 💻 • New
+            Fashion Arrivals 👗 • Free Shipping 🚀
           </div>
         </div>
       </div>
@@ -103,7 +110,11 @@ function FilterSidebar() {
           onClick={() => navigate("/category/men")}
           style={{ cursor: "pointer" }}
         >
-          <img src="https://i.ytimg.com/vi/M8leucgiVQk/hq720.jpg" alt="offer1" className="promo-img rounded" />
+          <img
+            src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=1200"
+            alt="offer1"
+            className="promo-img rounded"
+          />
           <div className="promo-tag">New</div>
         </div>
 
@@ -112,7 +123,11 @@ function FilterSidebar() {
           onClick={() => navigate("/category/women")}
           style={{ cursor: "pointer" }}
         >
-          <img src="https://i.ytimg.com/vi/ffOZVCdrx5s/hq720.jpg" alt="offer2" className="promo-img rounded" />
+          <img
+            src="https://i.ytimg.com/vi/DKsWfN51xBQ/maxresdefault.jpg"
+            alt="offer2"
+            className="promo-img rounded"
+          />
         </div>
 
         <div
@@ -120,10 +135,13 @@ function FilterSidebar() {
           onClick={() => navigate("/category/medicine")}
           style={{ cursor: "pointer" }}
         >
-          <img src="https://cdn.shopify.com/s/files/1/0654/3504/2039/files/D2C_Homepage_Banner_Payday-Jan_1500x800_978b3f59-75bf-4853-aeee-5f22c44f151d.jpg" alt="offer3" className="promo-img rounded" />
+          <img
+            src="https://cdn.shopify.com/s/files/1/0654/3504/2039/files/D2C_Homepage_Banner_Payday-Jan_1500x800_978b3f59-75bf-4853-aeee-5f22c44f151d.jpg"
+            alt="offer3"
+            className="promo-img rounded"
+          />
         </div>
       </div>
-
     </div>
   );
 }
